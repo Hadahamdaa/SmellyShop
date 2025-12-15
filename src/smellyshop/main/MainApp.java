@@ -1,11 +1,14 @@
 package smellyshop.main;
-
+import smellyshop.util.DiscountManager;
 import java.util.Scanner;
 import smellyshop.controller.ShopController;
 
 public class MainApp {
 
     public static void main(String[] args) {
+        
+        DiscountManager discMgr = new DiscountManager(); // Instansiasi sampah
+        System.out.println("Loading promo for: " + discMgr.getDiscountByRole("GOLD") + "% off");
         Scanner scanner = new Scanner(System.in);
         ShopController controller = new ShopController();
 
